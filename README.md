@@ -7,6 +7,7 @@
 <samp>I take ML from experiment to working product: models evaluated on held-out data, wrapped in software that is tested and shipped.</samp>
 
 <samp>
+<a href="https://neevmodh.github.io/portfolio/"><b>portfolio ↗</b></a> ·
 <a href="https://www.linkedin.com/in/neev-modh-43478a285/">linkedin</a> ·
 <a href="https://github.com/neevmodh">github</a> ·
 <a href="mailto:neevmodh205@gmail.com">mail</a>
