@@ -181,13 +181,13 @@ function render({ cal, prof, acts, now }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${VW}" height="${VH}" viewBox="0 0 ${VW} ${VH}" role="img" aria-label="${fmt(cal.total)} GitHub contributions in the last year; current streak ${st.current} days">
 <title>Live GitHub record: ${fmt(cal.total)} contributions in the last year</title>
 <style>
-  .up { opacity: 0; animation: up .9s cubic-bezier(.2,.7,.2,1) forwards; }
+  .up { animation: up .9s cubic-bezier(.2,.7,.2,1) both; }
   @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-  .h { opacity: 0; animation: h .5s ease-out forwards; }
-  @keyframes h { to { opacity: 1; } }
+  .h { animation: h .5s ease-out both; }
+  @keyframes h { from { opacity: 0; } to { opacity: 1; } }
   .ping { transform-box: fill-box; transform-origin: center; animation: ping 2s ease-out infinite; }
   @keyframes ping { from { transform: scale(1); opacity: .7; } to { transform: scale(3.2); opacity: 0; } }
-  @media (prefers-reduced-motion: reduce) { .up, .h { animation: none; opacity: 1; } .ping { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .up, .h { animation: none; } .ping { animation: none; } }
 </style>
 <rect x="0.5" y="0.5" width="${VW - 1}" height="${VH - 1}" rx="17.5" fill="#000" stroke="${LINE}"/>
 ${s}
