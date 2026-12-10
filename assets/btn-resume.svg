@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="46" viewBox="0 0 132 46" role="img" aria-label="RESUME">
+<rect x="0.5" y="0.5" width="131" height="45" rx="22.5" fill="#c8ff3e" stroke="#c8ff3e"/>
+<g transform="translate(22 13) scale(0.8333333333333334)" color="#000" fill="#000"><path d="M7 2.5h7.5l4.5 4.5v14.5H7z M14.5 2.5V7H19 M10 12h6 M10 15.5h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></g>
+<text x="53" y="27.68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.6" fill="#000">RESUME</text>
+</svg>

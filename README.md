@@ -1,37 +1,119 @@
-<div align="center">
+<a href="https://neevmodh.github.io/"><img src="assets/header.svg" width="100%" alt="Neev Modh — AI / ML engineer. I build ML systems that are honest about what they know, and ship the software around them."></a>
 
-# Neev Modh
+<p>
+<a href="https://neevmodh.github.io/"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
+<a href="https://neevmodh.github.io/Neev_Modh_CV.pdf"><img src="assets/btn-resume.svg" height="40" alt="Resume (PDF)"></a>
+<a href="https://www.linkedin.com/in/neev-modh-43478a285/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="https://www.youtube.com/@neevmodh1635"><img src="assets/btn-youtube.svg" height="40" alt="YouTube"></a>
+<a href="https://www.instagram.com/beyond_logic_codees/"><img src="assets/btn-instagram.svg" height="40" alt="Instagram"></a>
+<a href="mailto:neevmodh205@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email"></a>
+</p>
 
-<samp>AI / ML Engineer · Full-Stack & Data Systems · Ahmedabad, India</samp>
+Third-year B.Tech AI & ML student at Nirma University. I take ML from experiment to working product: PyTorch fine-tuning and evaluation, 3D computer vision, LLM and RAG pipelines, agentic workflows — measured on held-out data and shipped as tested software. **Open to AI/ML internships**, on-site, remote or international. 📄 [Resume (PDF)](https://neevmodh.github.io/Neev_Modh_CV.pdf)
 
-<samp>I take ML from experiment to working product: models evaluated on held-out data, wrapped in software that is tested and shipped.</samp>
+### `01` now
 
-<samp>
-<a href="https://neevmodh.github.io/portfolio/"><b>portfolio ↗</b></a> ·
-<a href="https://www.linkedin.com/in/neev-modh-43478a285/">linkedin</a> ·
-<a href="https://github.com/neevmodh">github</a> ·
-<a href="mailto:neevmodh205@gmail.com">mail</a>
-</samp>
+<img src="https://neevmodh.github.io/icons/orgs/devtrack.png" width="16" height="16" alt=""> **DevTrack** — Maintainer & Community Lead · <sub>Dec 2026 – present</sub>
+<br><sub>write access on an MIT-licensed developer platform with 440+ contributors · review PRs · built and run the community Discord</sub>
 
-</div>
+<img src="https://neevmodh.github.io/icons/orgs/iitd.png" width="16" height="16" alt=""> **IIT Delhi — Metamorphosis 2026** — Technical Mentor, AI & ML · <sub>May 2026 – present</sub>
+<br><sub>1 of 9 mentors chosen nationally · deep learning, NLP and solution-design sessions · code and architecture reviews</sub>
 
-<br/>
+<img src="https://neevmodh.github.io/icons/orgs/iiitd.png" width="16" height="16" alt=""> **IIIT Delhi — Young Creators Bootcamp (YCB 7)** — Program Head · <sub>Jun 2026</sub>
+<br><sub>led a week-long AI/ML + entrepreneurship bootcamp · coordinated 20+ mentors for 100+ students</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/neevmodh/neevmodh/main/profile-3d-contrib/profile-night-green.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/neevmodh/neevmodh/main/profile-3d-contrib/profile-green.svg" />
-  <img src="https://raw.githubusercontent.com/neevmodh/neevmodh/main/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3d contribution graph" />
-</picture>
+<img src="https://neevmodh.github.io/icons/orgs/fuse-crypto.png" width="16" height="16" alt=""> **Fuse Crypto** — organization member, building on Fuse Network · <sub>Dec 2026 – present</sub>
 
-### now
+### `02` live record
 
-**IIT Delhi — Metamorphosis 2026** — Technical Mentor, AI/ML, May 2026 – present
-<br/><samp>1 of 9 mentors chosen nationally · deep learning, NLP and solution-design sessions · code and architecture reviews</samp>
+<a href="https://neevmodh.github.io/#github"><img src="https://raw.githubusercontent.com/neevmodh/neevmodh/live/live.svg" width="100%" alt="Live GitHub record: contributions in the last year, streaks and recent activity, redrawn every 2 hours"></a>
 
-**IIIT Delhi — Young Creators Bootcamp (YCB 7)** — Program Head, Jun 2026
-<br/><samp>led a week-long AI/ML + entrepreneurship bootcamp · coordinated 20+ mentors for 100+ students</samp>
+<sub>Redrawn every 2 hours by a GitHub Action from my public calendar and activity.</sub>
 
-### 🌟 open source
+### `03` featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://neevmodh.github.io/Roomnesia/"><img src="https://neevmodh.github.io/media/live/roomnesia.jpg" width="100%" alt="Roomnesia landing page"></a>
+<br><b><a href="https://github.com/neevmodh/Roomnesia">Roomnesia</a></b> <sub>· 3D vision · robotics</sub>
+<br><sub>Two phone videos → one metric 3D scene (VGGT) → what moved, appeared or vanished. Areas the cameras never saw are reported as unverifiable, not guessed.</sub>
+<br><samp>90% recall · 21 held-out real pairs · model load 555 s → 6 s</samp>
+<br><sub><a href="https://neevmodh.github.io/Roomnesia/">live ↗</a> · <a href="https://github.com/neevmodh/Roomnesia">code</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://haanji-psi.vercel.app"><img src="https://neevmodh.github.io/media/live/haanji.jpg" width="100%" alt="HaanJi landing page"></a>
+<br><b><a href="https://github.com/neevmodh/haanji-voice">HaanJi</a></b> <sub>· voice AI · banking</sub>
+<br><sub>The AI talks, a deterministic policy gate decides: authentication, consent tokens and every banking action live in plain code. Encrypted, hash-chained ledger.</sub>
+<br><samp>0 control violations · 276 tests · 5 languages</samp>
+<br><sub><a href="https://haanji-psi.vercel.app">live ↗</a> · <a href="https://github.com/neevmodh/haanji-voice">code</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://neevmodh.github.io/nidhi/"><img src="https://neevmodh.github.io/media/live/nidhi.jpg" width="100%" alt="Nidhi landing page"></a>
+<br><b><a href="https://github.com/neevmodh/nidhi">Nidhi</a></b> <sub>· web3 · ETHGlobal global finalist</sub>
+<br><sub>Pays contributors on their own chain only after the work is checked: ENSv2 roles, a Uniswap v4 hook that refuses to swap until every rule passes, Chainlink CCIP.</sub>
+<br><samp>global finalist · ~7 min cross-chain settle · 3 protocols</samp>
+<br><sub><a href="https://neevmodh.github.io/nidhi/">live ↗</a> · <a href="https://github.com/neevmodh/nidhi">code</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://nidhi-gujarat.vercel.app"><img src="https://neevmodh.github.io/media/live/nidhi-life.jpg" width="100%" alt="Nidhi · Mission LiFE landing page"></a>
+<br><b><a href="https://github.com/neevmodh/Nidhi-LiFE">Nidhi · Mission LiFE</a></b> <sub>· energy product · Gujarat</sub>
+<br><sub>An energy agent that proves what it saves. Household app for Android, iPhone and web from one Expo codebase, plus GEDA/DISCOM consoles in 3 languages.</sub>
+<br><samp>3 platforms, 1 codebase · 4 test layers in CI</samp>
+<br><sub><a href="https://nidhi-gujarat.vercel.app">live ↗</a> · <a href="https://github.com/neevmodh/Nidhi-LiFE">code</a> · <a href="https://youtu.be/PRn3FF_PhPI">demo</a></sub>
+</td>
+</tr>
+</table>
+
+### `04` ML, measured
+
+| project | what it does | result |
+|---|---|---|
+| [**GraphSleuth**](https://github.com/neevmodh/graphsleuth) | fraud investigation agent: the LLM proposes, a deterministic policy engine approves · trained only on data before Oct 2016 | **0.934 AUC** on later months (4 seeds) · 84 tests |
+| [**MATRIVA**](https://github.com/neevmodh/MATRIVA) | evidence-grounded pregnancy companion · RAG that cites a source or refuses · I owned retrieval, safety and evaluation | **95% tuned vs 71% held-out**, reported honestly |
+| [**SignTrace**](https://github.com/neevmodh/SignTrace) | traffic-sign recognition · MobileNetV3-Large fine-tuned in PyTorch, validation split by tracking sequence | **84.04%** accuracy on the official GTSRB test set, scored once |
+| [**Solar Intel**](https://github.com/neevmodh/Solar-intel) | solar fleet intelligence · XGBoost failure prediction, RAG chat, 4-step agentic workflow | **0.981 AUC** · [live](https://solar-intel-six.vercel.app) |
+| [**Redrob Ranker**](https://github.com/neevmodh/redrob-candidate-ranker) | ranks candidates against a job description, deterministic, zero API calls | **100,000 candidates in ~25 s** on CPU · [live](https://redrobai-candidate-ranker.streamlit.app/) |
+| [**Phantom Protocol**](https://github.com/neevmodh/PHANTOM-PROTOCOL) | image, video, voice, document and URL forensics on CPU | **top 20** of 120+ countries at Global iSAFE |
+| [**ARGUS**](https://github.com/neevmodh/ARGUS) | accident-risk platform on a full Lambda architecture · HDFS, MapReduce, Hive, Spark ML, Kafka, MongoDB, Airflow | **7.7M** records, one docker-compose |
+| [**Prahari**](https://github.com/neevmodh/Prahari) | cross-camera vehicle tracking for Gujarat Police CCTV | plate read in **0.68 s** · 348 tests in CI |
+
+### `05` more live products
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://shipsync-pink.vercel.app"><img src="https://neevmodh.github.io/media/live/shipsync.jpg" width="100%" alt="ShipSync landing page"></a>
+<br><b><a href="https://github.com/neevmodh/shipsync">ShipSync</a></b><br><sub>logistics · <a href="https://shipsync-pink.vercel.app">live ↗</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://neevmodh.github.io/causaltwin-hvac/"><img src="https://neevmodh.github.io/media/live/causaltwin.jpg" width="100%" alt="CausalTwin landing page"></a>
+<br><b><a href="https://github.com/neevmodh/causaltwin-hvac">CausalTwin</a></b><br><sub>causal ML · HVAC · <a href="https://neevmodh.github.io/causaltwin-hvac/">live ↗</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://veriloop-demo.vercel.app"><img src="https://neevmodh.github.io/media/live/veriloop.jpg" width="100%" alt="VeriLoop landing page"></a>
+<br><b><a href="https://github.com/neevmodh/veriloop">VeriLoop</a></b><br><sub>chip verification · <a href="https://veriloop-demo.vercel.app">live ↗</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ecopower3.vercel.app"><img src="https://neevmodh.github.io/media/live/ecopower3.jpg" width="100%" alt="EcoPower 3.0 landing page"></a>
+<br><b><a href="https://github.com/neevmodh/EcoPower3.0">EcoPower 3.0</a></b><br><sub>energy SaaS · <a href="https://ecopower3.vercel.app">live ↗</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://gridlens-50047133296.development.catalystappsail.in/"><img src="https://neevmodh.github.io/media/live/gridlens.jpg" width="100%" alt="GridLens landing page"></a>
+<br><b><a href="https://github.com/neevmodh/GridLens">GridLens</a></b><br><sub>forecasting · <a href="https://gridlens-50047133296.development.catalystappsail.in/">live ↗</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://eco-power2-0.vercel.app"><img src="https://neevmodh.github.io/media/live/ecopower2.jpg" width="100%" alt="EcoPower 2.0 landing page"></a>
+<br><b><a href="https://github.com/neevmodh/EcoPower2.0">EcoPower 2.0</a></b><br><sub>energy · INSTINCT top 5 · <a href="https://eco-power2-0.vercel.app">live ↗</a></sub>
+</td>
+</tr>
+</table>
+
+### `06` open source
 
 <samp>
 
@@ -43,74 +125,42 @@
 
 </samp>
 
-### 🏆 hackathons & achievements
+### `07` honors
 
 <samp>
-ETHGlobal Mumbai — global finalist · <a href="https://github.com/neevmodh/nidhi">nidhi</a>, cross-chain DAO grant payouts<br/>
+ETHGlobal Mumbai — global finalist · <a href="https://github.com/neevmodh/nidhi">Nidhi</a><br/>
 Global iSAFE Hackathon 2026 — top 20 teams, 120+ countries · <a href="https://github.com/neevmodh/PHANTOM-PROTOCOL">Phantom Protocol</a><br/>
 India–Israel International Hackathon — 3rd of 600+ squads · <a href="https://github.com/neevmodh/Restorative-Care-">Restorative Care</a><br/>
 IntelliSmart INSTINCT 4.0 — national grand finale, top 5 · <a href="https://github.com/neevmodh/EcoPower2.0">EcoPower 2.0</a><br/>
-IIT Gandhinagar HackCult — 3rd rank, solo vs squads<br/>
-IIT Delhi SquareHacks — final 6, countrywide<br/>
+IIT Gandhinagar HackCult — 3rd rank, solo vs squads · <a href="https://github.com/neevmodh/LiFEline">LiFEline</a><br/>
+IIT Delhi SquareHacks — final 6<br/>
 NIT Hamirpur Hackathon — top 10 nationwide<br/>
-DDCET 2025 — AIR 174 of 19,000 (99th percentile)
+DDCET 2025 — AIR 174 of 19,000
 </samp>
 
-### featured work
+### `08` stack
 
-**🤖 AI / ML**
+<img src="assets/stack.svg" width="100%" alt="Tech stack: Python, PyTorch, scikit-learn, XGBoost, OpenCV, VGGT, Grounding DINO, SigLIP, YOLOv8, RAG, agentic workflows, PostgreSQL, Kafka, Spark, Hadoop, Airflow, MongoDB, DuckDB, TypeScript, Next.js, React, FastAPI, Expo, three.js, Docker, GitHub Actions, Vercel, Supabase">
 
-| project | what it does | result |
-|---|---|---|
-| [**Roomnesia**](https://github.com/neevmodh/Roomnesia) | 3D change detection for robots from two phone videos · VGGT, Grounding DINO, SigLIP | 90% recall on 21 held-out real pairs · model load 555 s → 6 s |
-| [**GraphSleuth**](https://github.com/neevmodh/graphsleuth) | fraud investigation agent: the LLM proposes, a deterministic policy engine approves | 0.934 AUC on later months · 84 tests |
-| [**MATRIVA**](https://github.com/neevmodh/MATRIVA) | evidence-grounded pregnancy companion · RAG that cites a source or refuses | 71% clean held-out vs 95% tuned, reported honestly |
-| [**SignTrace**](https://github.com/neevmodh/SignTrace) | traffic-sign recognition · MobileNetV3 fine-tuned in PyTorch, leakage-safe splits | 84.04% accuracy on the official GTSRB test set |
-| [**Solar-intel**](https://github.com/neevmodh/Solar-intel) | solar fleet intelligence · XGBoost maintenance, RAG chat, agentic workflow | 0.981 AUC-ROC · [live](https://solar-intel-six.vercel.app/chat) |
+### `09` a year in 3D
 
-**⚡ energy & climate**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/neevmodh/neevmodh/main/profile-3d-contrib/profile-night-green.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/neevmodh/neevmodh/main/profile-3d-contrib/profile-green.svg" />
+  <img src="https://raw.githubusercontent.com/neevmodh/neevmodh/main/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contribution graph" />
+</picture>
 
-| project | what it does | links |
-|---|---|---|
-| [**Nidhi**](https://github.com/neevmodh/Nidhi-LiFE) | Mission LiFE app for Gujarat: live smart meter, AI energy agent, meter-proved actions, society duels, DISCOM + GEDA consoles · FastAPI, Next.js, Expo · 451 tests | [live](https://nidhi-gujarat.vercel.app) · [demo](https://youtu.be/PRn3FF_PhPI) |
-| [**EcoPower 3.0**](https://github.com/neevmodh/EcoPower3.0) | Energy-as-a-Service above AMI · 64 migrations, RLS checked by 299 pgTAP assertions, MQTT ingest, tariff engine | [live](https://ecopower3.vercel.app) |
-| [**EcoPower 2.0**](https://github.com/neevmodh/EcoPower2.0) | smart solar management · three role-based dashboards, AI recommendations · INSTINCT 4.0 finalist | [live](https://eco-power2-0.vercel.app) |
-
-**🗄️ data & systems**
-
-| project | what it does |
-|---|---|
-| [**ARGUS**](https://github.com/neevmodh/ARGUS) | big-data accident risk platform over 7.7M records · HDFS, MapReduce, Hive, Spark ML, Kafka streaming, MongoDB, Airflow |
-| [**Prahari**](https://github.com/neevmodh/Prahari) | cross-camera vehicle tracking for Gujarat Police CCTV · reads a plate end to end in 0.68 s · 348 tests in CI |
-| [**ShipSync**](https://github.com/neevmodh/shipsync) | one shared shipment record for exporters, forwarders, brokers and transporters · LogiTHON 2026 · [live](https://shipsync-pink.vercel.app) |
-
-### stack
+### `10` education
 
 <samp>
-<b>AI / ML</b> — Python · PyTorch · scikit-learn · XGBoost · OpenCV · 3D reconstruction · LLMs · RAG · agentic AI<br/>
-<b>backend & data</b> — FastAPI · PostgreSQL (RLS, partitioning) · Supabase · MongoDB · Kafka · Spark · Hadoop · Airflow<br/>
-<b>frontend & mobile</b> — TypeScript · React · Next.js · React Native / Expo · Tailwind · three.js<br/>
-<b>ship</b> — Docker · GitHub Actions · Vercel · Render · AWS · Linux
+<img src="https://neevmodh.github.io/icons/orgs/nirma.png" width="14" height="14" alt=""> Nirma University — B.Tech, Artificial Intelligence & Machine Learning · 2025 – 2028<br/>
+<img src="https://neevmodh.github.io/icons/orgs/gtu.png" width="14" height="14" alt=""> Government Polytechnic (GTU) — Diploma, Computer Engineering · 2022 – 2025 · full-stack intern, Jul – Sep 2024
 </samp>
-
-### education
-
-<samp>
-Nirma University — B.Tech, Artificial Intelligence & Machine Learning, 2025 – 2028<br/>
-Government Polytechnic (GTU) — Diploma, Computer Engineering, 2022 – 2025
-</samp>
-
-### stats
-
-<div align="center">
-
-<img src="https://github-readme-stats-fast.vercel.app/api?username=neevmodh&show_icons=true&hide_border=true&bg_color=00000000&title_color=3fb950&icon_color=3fb950&text_color=8b949e&count_private=true" height="165" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=neevmodh&layout=compact&hide_border=true&bg_color=00000000&title_color=3fb950&text_color=8b949e&langs_count=8" height="165" />
-
-</div>
 
 <br/>
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=neevmodh&color=555555&style=flat-square&label=views" />
+<a href="https://neevmodh.github.io/"><b>neevmodh.github.io</b></a> · <a href="https://neevmodh.github.io/Neev_Modh_CV.pdf">resume (PDF)</a> · <a href="mailto:neevmodh205@gmail.com">neevmodh205@gmail.com</a>
+<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=neevmodh&color=111111&style=flat-square&label=profile+views" alt="profile views" />
 </div>
