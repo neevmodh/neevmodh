@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-12T03:30:49.770Z",
+ "total": 3238,
+ "today": 0,
+ "current": 5,
+ "longest": 37,
+ "best": 516,
+ "followers": 14,
+ "repos": 54,
+ "commits": 2295,
+ "prs": 313,
+ "issues": 409,
+ "reviews": 74,
+ "activity": [
+  {
+   "kind": "issue",
+   "what": "opened 21 issues in haanji-voice",
+   "at": "2026-12-11T17:25:50Z"
+  },
+  {
+   "kind": "issue",
+   "what": "labeled 64 issues in haanji-voice",
+   "at": "2026-12-11T17:25:50Z"
+  },
+  {
+   "kind": "pr",
+   "what": "merged 3 PRs in haanji-voice",
+   "at": "2026-12-11T16:27:54Z"
+  },
+  {
+   "kind": "push",
+   "what": "pushed 9 times to haanji-voice",
+   "at": "2026-12-11T16:19:22Z"
+  }
+ ]
+}
