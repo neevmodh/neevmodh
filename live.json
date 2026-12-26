@@ -1,0 +1,41 @@
+{
+ "updated": "2026-12-26T13:23:56.481Z",
+ "total": 3741,
+ "today": 28,
+ "current": 3,
+ "longest": 37,
+ "best": 516,
+ "followers": 14,
+ "repos": 56,
+ "commits": 2204,
+ "prs": 274,
+ "issues": 391,
+ "reviews": 74,
+ "activity": [
+  {
+   "kind": "comment",
+   "what": "left 18 comments in tigergraph/tigergraph-mcp",
+   "at": "2026-12-23T13:31:09Z"
+  },
+  {
+   "kind": "push",
+   "what": "pushed 2 times to expl-ml-vcs",
+   "at": "2026-12-21T05:37:17Z"
+  },
+  {
+   "kind": "pr",
+   "what": "merged 3 PRs in expl-ml-vcs",
+   "at": "2026-12-21T05:37:16Z"
+  },
+  {
+   "kind": "push",
+   "what": "pushed 10 times to trust-gate",
+   "at": "2026-12-20T17:37:23Z"
+  },
+  {
+   "kind": "create",
+   "what": "open-sourced trust-gate",
+   "at": "2026-12-20T08:34:40Z"
+  }
+ ]
+}
