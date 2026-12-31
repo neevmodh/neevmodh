@@ -42,11 +42,11 @@ Third-year B.Tech AI & ML student at Nirma University. I take ML from experiment
 <br><sub><a href="https://neevmodh.github.io/Roomnesia/">live ↗</a> · <a href="https://github.com/neevmodh/Roomnesia">code</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://haanji-psi.vercel.app"><img src="https://neevmodh.github.io/media/live/haanji.jpg" width="100%" alt="HaanJi landing page"></a>
-<br><b><a href="https://github.com/neevmodh/haanji-voice">HaanJi</a></b> <sub>· voice AI · banking</sub>
+<a href="https://haanji.13-126-20-52.sslip.io"><img src="https://neevmodh.github.io/media/live/haanji.jpg" width="100%" alt="HaanJi landing page"></a>
+<br><b><a href="https://github.com/neevmodh/haanji-voice">HaanJi</a></b> <sub>· voice AI · banking · AUreka 2nd rank</sub>
 <br><sub>The AI talks, a deterministic policy gate decides: authentication, consent tokens and every banking action live in plain code. Encrypted, hash-chained ledger.</sub>
-<br><samp>0 control violations · 276 tests · 5 languages</samp>
-<br><sub><a href="https://haanji-psi.vercel.app">live ↗</a> · <a href="https://github.com/neevmodh/haanji-voice">code</a></sub>
+<br><samp>2nd rank, AU Small Finance Bank hackathon · 0 control violations · 3,103 tests</samp>
+<br><sub><a href="https://haanji.13-126-20-52.sslip.io">live ↗</a> · <a href="https://github.com/neevmodh/haanji-voice">code</a></sub>
 </td>
 </tr>
 <tr>
@@ -129,6 +129,7 @@ Third-year B.Tech AI & ML student at Nirma University. I take ML from experiment
 
 <samp>
 ETHGlobal Mumbai — global finalist · <a href="https://github.com/neevmodh/nidhi">Nidhi</a><br/>
+AUreka, the AU Small Finance Bank hackathon — 2nd rank · <a href="https://github.com/neevmodh/haanji-voice">HaanJi</a><br/>
 Global iSAFE Hackathon 2026 — top 20 teams, 120+ countries · <a href="https://github.com/neevmodh/PHANTOM-PROTOCOL">Phantom Protocol</a><br/>
 India–Israel International Hackathon — 3rd of 600+ squads · <a href="https://github.com/neevmodh/Restorative-Care-">Restorative Care</a><br/>
 IntelliSmart INSTINCT 4.0 — national grand finale, top 5 · <a href="https://github.com/neevmodh/EcoPower2.0">EcoPower 2.0</a><br/>
